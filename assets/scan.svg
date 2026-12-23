@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 214" width="400" height="214" role="img" aria-labelledby="title desc">
+<title id="title">Ultrasonic scan</title>
+<desc id="desc">Illustration of the simulated servo scan from centre to 160 degrees on the left and 20 degrees on the right.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="0.75"><stop stop-color="#091828"/><stop offset="1" stop-color="#0c2332"/></linearGradient>
+ <pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#6989a5" opacity=".32"/></pattern>
+ <style>
+ @keyframes flow { to {stroke-dashoffset:-700} }
+ @keyframes glint {0%,100% {opacity:.4} 50% {opacity:1}}
+ .pulse {animation:flow 6s linear infinite}
+ .glint {animation:glint 3s ease-in-out infinite}
+ @media (prefers-reduced-motion:reduce) {* {animation:none !important}}
+ </style>
+ <linearGradient id="beam"><stop stop-color="#0ab99c" stop-opacity="0"/><stop offset="1" stop-color="#42ffcb" stop-opacity=".48"/></linearGradient>
+ <clipPath id="crop"><rect width="400" height="214" rx="20"/></clipPath>
+ <style>@keyframes sweep{0%,12%,96%,100% {transform:rotate(0deg)} 29%,40%{transform:rotate(-70deg)} 68%,82%{transform:rotate(70deg)}}
+ .sweep{animation:sweep 6.8s ease-in-out infinite;transform-origin:200px 185px}</style>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+<rect width="400" height="214" rx="20" fill="url(#bg)"/><rect width="400" height="214" rx="20" fill="url(#dot)"/><g clip-path="url(#crop)"><path d="M200 185L50.6 130.6" fill="none" stroke="#417888" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M200 185L108.8 54.8" fill="none" stroke="#417888" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M200 185L200.0 26.0" fill="none" stroke="#417888" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M200 185L291.2 54.8" fill="none" stroke="#417888" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M200 185L349.4 130.6" fill="none" stroke="#417888" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M162.4 171.3A40 40 0 0 1 237.6 171.3" fill="none" stroke="#457689" stroke-width="2.3" />
+<path d="M126.7 158.3A78 78 0 0 1 273.3 158.3" fill="none" stroke="#457689" stroke-width="2.3" />
+<path d="M91.0 145.3A116 116 0 0 1 309.0 145.3" fill="none" stroke="#457689" stroke-width="2.3" />
+<path d="M55.2 132.3A154 154 0 0 1 344.8 132.3" fill="none" stroke="#457689" stroke-width="2.3" />
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-70 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-65 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-60 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-55 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-50 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-45 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-40 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-35 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-30 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-25 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-20 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-15 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-10 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(-5 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(0 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(5 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(10 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(15 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(20 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(25 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(30 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(35 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(40 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(45 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(50 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(55 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(60 200 185)"/>
+<path d="M200 20V24" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(65 200 185)"/>
+<path d="M200 20V29" fill="none" stroke="#92b1c0" stroke-width="2" transform="rotate(70 200 185)"/>
+<circle cx="123" cy="157" r="15" fill="#ffc070" opacity=".16"/>
+<circle cx="123" cy="157" r="6" fill="#ffc070" />
+<circle cx="200" cy="80" r="15" fill="#ffc070" opacity=".16"/>
+<circle cx="200" cy="80" r="6" fill="#ffc070" />
+<circle cx="329" cy="138" r="15" fill="#ffc070" opacity=".16"/>
+<circle cx="329" cy="138" r="6" fill="#ffc070" />
+<g class="sweep"><path d="M200 185L120 43Q150 24 200 22Z" fill="url(#beam)"/><path d="M200 185V23" stroke="#57ffcf" stroke-width="4"/></g><circle cx="200" cy="185" r="17" fill="#112b37" stroke="#59f4d0" stroke-width="3"/>
+<circle cx="200" cy="185" r="7" fill="#59f4d0" />
+<text x="22" y="186" fill="#f2f8ff" font-size="21" >160°</text>
+<text x="375" y="186" fill="#f2f8ff" font-size="21" text-anchor="end">20°</text>
+</g>
+</g>
+</svg>
