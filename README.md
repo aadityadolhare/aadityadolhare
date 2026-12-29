@@ -1,43 +1,47 @@
-<img src="assets/header.svg" width="100%" alt="Aaditya Dolhare · Digital design, embedded systems and IoT · Pune, India · B.E. 2028">
+<a href="https://github.com/aadityadolhare/aadityadolhare/blob/main/assets/rover.stl"><img src="assets/workbench.webp" width="100%" alt="Aaditya Dolhare · E&amp;TC · Pune · 2028. Open the 3D rover concept."></a>
 
-I’m **Aadi**, an Electronics & Telecommunication student at **JSPM’s BSIOTR, Pune**. I started with Arduino simulations and now I’m learning Verilog. I like testing the cases that are easy to overlook, like a missing echo or two requests arriving on the same clock edge.
+<p align="center"><a href="https://github.com/aadityadolhare/aadityadolhare/blob/main/assets/rover.stl"><strong>Spin the 3D rover ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/aadityadolhare939ab3337">LinkedIn ↗</a></p>
 
-## Selected projects
+I’m **Aadi**, a third-year Electronics & Telecommunication student at **JSPM’s BSIOTR, Pune**. I’m exploring embedded systems, robotics, IoT and digital design. I like testing the easy-to-miss cases, like a sensor that goes quiet or two requests that arrive on the same clock edge.
 
-<a href="https://github.com/aadityadolhare/synchronous-fifo"><img align="right" width="25%" src="assets/timing.svg" alt="FIFO trace showing the full flag clearing at 205 ns"></a>
+## Projects
+
+<a href="https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot"><img align="right" width="29%" src="assets/robot.webp" alt="3D concept of the rover scanning left and right"></a>
+
+### [Obstacle avoidance robot](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot)
+
+What happens if the sensor gets **no echo**? My Arduino robot stops when all three front readings fail. If the average distance is **25 cm or less**, it reverses and scans both sides. I tested the logic in Tinkercad.
+
+[Arduino sketch](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot/blob/main/final.ino) · [Test results](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot/blob/main/TEST_RESULTS.md) · [Pinout](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot/blob/main/CIRCUIT_AND_PINOUT.md)
+
+<br clear="right">
+
+<a href="https://github.com/aadityadolhare/synchronous-fifo"><img align="right" width="29%" src="assets/fifo.webp" alt="Concept animation of 16 FIFO slots filling and emptying in order"></a>
 
 ### [Synchronous FIFO](https://github.com/aadityadolhare/synchronous-fifo)
 
-At **205 ns**, all 16 slots are full. A read and a write arrive together. My design returns `0x11` and blocks the write. I checked [2,158 cycles](https://github.com/aadityadolhare/synchronous-fifo/blob/main/results/simulation.txt) against a queue model across two configurations.
+At **205 ns**, a read and a write arrive together at a full FIFO. My Verilog design returns the oldest byte, `0x11`, and blocks the write. I checked [2,158 cycles](https://github.com/aadityadolhare/synchronous-fifo/blob/main/results/simulation.txt) against a queue model across two configurations.
 
 [Verilog RTL](https://github.com/aadityadolhare/synchronous-fifo/blob/main/rtl/sync_fifo.v) · [Testbench](https://github.com/aadityadolhare/synchronous-fifo/blob/main/tb/tb_fifo.sv) · [Read the waveform](https://github.com/aadityadolhare/synchronous-fifo/blob/main/docs/verification.md)
 
 <br clear="right">
 
-<a href="https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot"><img align="right" width="25%" src="assets/scan.svg" alt="Servo scan from 90 degrees to 160 degrees left and 20 degrees right"></a>
-
-### [Obstacle avoidance robot](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot)
-
-Within **25 cm** of an obstacle, my simulated Arduino robot reverses and scans both sides. If the ultrasonic sensor gets no valid echo, the robot stops. I tested both cases in Tinkercad.
-
-[Arduino sketch](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot/blob/main/final.ino) · [Test results](https://github.com/aadityadolhare/autonomous-obstacle-avoidance-robot/blob/main/TEST_RESULTS.md)
-
-<br clear="right">
-
-<a href="https://github.com/aadityadolhare/smart-street-light"><img align="right" width="25%" src="assets/street.svg" alt="Illustration of four street lights brightening as an object approaches at night"></a>
+<a href="https://github.com/aadityadolhare/smart-street-light"><img align="right" width="29%" src="assets/street.webp" alt="Concept animation of four street lights brightening as a car approaches"></a>
 
 ### [Smart street lights](https://github.com/aadityadolhare/smart-street-light)
 
-I paired an HC-SR04 with a photoresistor to control four LEDs in Tinkercad. At night, an object within **50 cm** changes the PWM value from `45` to `255`. In daylight the LEDs stay off.
+I paired a light sensor with an ultrasonic sensor in Tinkercad. The four LEDs stay off in daylight. At night, an object within **50 cm** changes the Arduino’s PWM output from `45` to `255`.
 
 [Arduino sketch](https://github.com/aadityadolhare/smart-street-light/blob/main/final.ino) · [See all three states](https://github.com/aadityadolhare/smart-street-light#simulation-testing)
 
 <br clear="right">
 
-## Beyond the repositories
+_The 3D models illustrate the projects. Each repository shows the actual simulation results._
 
-During two internships at **Emertxe**, I connected simulated STM32 sensor readings to the team’s Python dashboard. I also programmed an ESP32 in Wokwi to send EV charging data to ThingsBoard over MQTT.
+## EV systems at Emertxe
 
-I’m exploring **VLSI and PCB design**. I use Claude and Codex to help debug embedded code, then check the behaviour in simulation.
+**Charging station** · I programmed an ESP32 in PlatformIO and simulated it in Wokwi. It detects when the EV is plugged in, controls a relay and sends voltage, current and temperature readings to ThingsBoard over MQTT.
 
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/aadityadolhare939ab3337)
+**Driver assistance dashboard** · I led the student team and connected simulated STM32 sensor readings from PICSimLab to Emertxe’s Python dashboard.
+
+I’m also exploring PCB design and AI-assisted debugging. I use Claude and Codex to investigate issues, then check the fixes in simulation.
